@@ -1,0 +1,19 @@
+.partners__container {
+  padding: 70px 0 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.partners__title {
+  color: $colorTextSecondary;
+  font-size: 22px;
+  padding-bottom: 20px;
+}
+.partners__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 25px;
+}

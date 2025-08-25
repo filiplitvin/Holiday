@@ -1,0 +1,27 @@
+.hero {
+  min-height: 100dvh;
+  background-image: url(../img/hero/background.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.hero__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+}
+.hero__title {
+  text-align: center;
+  margin-top: 215px;
+  font-size: 30px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.hero__text {
+  font-size: 18px;
+  text-align: center;
+  font-weight: 300px;
+  font-family: $fontSecondary;
+}

@@ -1,0 +1,28 @@
+.header {
+  position: relative;
+}
+.header__container {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 112px;
+  justify-content: center;
+}
+.autorization {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+}
+.autorization__link {
+  display: block;
+  padding: 10px 15px;
+}
+.autorization__link--active {
+  border: 2px solid $colorTextPrimary;
+  border-radius: 25px;
+}
